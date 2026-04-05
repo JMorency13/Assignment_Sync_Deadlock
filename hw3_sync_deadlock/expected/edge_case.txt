@@ -1,0 +1,11 @@
+System state:
+  Processes: 3, Resource types: 2
+  Available: [0, 1]
+
+Running Detection Algorithm...
+
+  Step 1: P1 can finish (Request [0, 1] <= Work [0, 1]) -> Work = [1, 1]
+  Step 2: P2 can finish (Request [1, 0] <= Work [1, 1]) -> Work = [1, 2]
+
+Result: NO DEADLOCK
+Finish sequence: <P1, P2>

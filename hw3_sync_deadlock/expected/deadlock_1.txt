@@ -1,0 +1,11 @@
+System state:
+  Processes: 5, Resource types: 3
+  Available: [0, 0, 0]
+
+Running Detection Algorithm...
+
+  Step 1: P0 can finish (Request [0, 0, 0] <= Work [0, 0, 0]) -> Work = [0, 1, 0]
+  (No more processes can finish)
+
+Result: DEADLOCK DETECTED
+Deadlocked processes: {P1, P2, P3, P4}
